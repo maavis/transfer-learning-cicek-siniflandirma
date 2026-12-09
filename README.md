@@ -36,7 +36,7 @@ MobileNetV2 (ImageNet ön eğitimli)
 - Transfer Learning yöntemi kullanılmıştır.
 
 ## Test Sonucu
-Test Accuracy: BURAYA GERÇEK SONUCU YAZ
+Test Accuracy: 0
 
 ## Proje Dosyası
 Transfer_Learning_Cicek_Siniflandirma.ipynb
